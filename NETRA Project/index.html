@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NETRA Robot Monitoring System</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand"> 
+            <div class="brand-logo">N</div>
+                <div>
+                    <h1>NETRA</h1>
+                    <p>ROBOT MISSION CONTROL</p>
+                </div>
+            
+        </div>
+        <nav>
+           
+             <a href="#dashboard" >Dashboard</a>
+             <a href="#fleet" >Fleet</a>
+             <a href="#Telemetry" >telemetry</a>
+             <a href="#alerts" >Alerts</a>
+        </nav>
+<div class=""header-right">
+    <span class ="online-dot"></span>
+    <span>SYSTEM ONLINE</span>
+    <strong id="clock">--:--:--</strong>
+</div>
+<button id="dispatch-open" type="button">+Dispatch Mission</button>
+    </header>
+    <script src ="script.js"></script>
+
+<main class="page">
+ <section class="kpi-grid">
+   <article class="kpi-card">
+      <span>ROVERS ONLINE</span>
+    <h2 id="online-count">6 / 6</h2>
+    <p>Active Rover units</p>
+   </article>
+
+   <article class="kpi-card">
+      <span>AVERAGE BATTERY</span>
+    <h2 id="avarage battery">58%</h2>
+    <p>Fleet battery level</p>
+   </article>
+
+   <article class="kpi-card">
+      <span>OPEN ALERTS</span>
+    <h2 id="alert-count">0 </h2>
+    <p>requires attention</p>
+   </article>
+
+   <article class="kpi-card">
+      <span>DISTANCE COUNT</span>
+    <h2 id="distance">13.6km</h2>
+    <p>Total simulated distance</p>
+   </article>
+
+
+ </section>
+
+</main>
+
+
+
+
+[12/2/2026 12:33 PM] Dr. Tulasi Sajja: <!-- ================= DASHBOARD HEADING ================= -->
+ <section id="dashboard" class="section-heading">
+    <div>
+        <h2>Fleet Overview</h2>
+        <p>Monitor all campus rover activities.</p>
+    </div>
+    <span class="live-tag">● LIVE MONITORING</span>
+</section>
+[12/2/2026 12:33 PM] Dr. Tulasi Sajja: /* ================= SECTION HEADING ================= */
+.section-heading
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+ 
+/* Section title */
+.section-heading h2
+{
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+ 
+/* Section description */
+.section-heading p
+{
+    color: #91a8c5;
+}
+ 
+/* Live monitoring indicator */
+.live-tag
+{
+    color: #39d6a0;
+    background: #12382f;
+    padding: 9px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+<!--=========FLEET MANAGEMENT===========--><!--Displays all rovers inn a dynamic table-->
+<section class="panel" id="fleet">
+    <div class="panel-title">
+        <div>
+            <h2>Fleet Management</h2>
+            <p>Campus rover information</p>
+        </div>
+<!-- Allows searching rovers by ID or zone -->
+        <input type="search" id="rover-search" placeholder="Search rover or zone...">
+    </div>
+<!-- Scrollable rover information table -->
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Rover ID</th>
+                    <th>Zone</th>
+                    <th>Status</th>
+                    <th>Battery</th>
+                    <th>Temperature</th>
+                    <th>Sonar Distance</th>
+                    <th>Speed</th>
+                </tr>
+            </thead>
+<!-- JavaScript dynamically inserts rover records here -->
+            <tbody id="fleet-body">
+ 
+            </tbody>
+        </table>
+    </div>
+    <p class="table-note"> Select a rover row to view its sensor readings and telemetry history. </p>
+</section>
+.panel
+{
+    padding:22px;
+    margin-bottom:20px;
+    min-width:0;
+}
+
+</body>
+</html>

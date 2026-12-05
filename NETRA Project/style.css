@@ -1,0 +1,126 @@
+* {
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+html
+{
+    scroll-behaviour:smooth;
+
+}
+body
+{
+    background:#08111f;
+    color:#edf4ff;
+    font-family:Arial,sans-serif;
+    min-height:100vh;
+}
+button,input,select{
+    font-family:inherit;
+}
+button{
+    background:#287ee8;
+    border:0;
+    color:white;
+    padding:12px 20px;
+    cursor:pointer;
+    font-weight:bold;
+    border-radius: 8px;
+
+}
+button:hover{
+    background:#1765c3;
+}
+.topbar{
+    min-height: 82px;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    gap:20px;
+    padding: 15px;
+    background:#111f34;
+    border-bottom: 1px solid #2a3d59;
+}
+.brand{
+    display:flex;
+    align-items: center;
+    gap:12px;
+}
+
+
+/* NETRA logo styling */
+.brand-logo
+{ background: #287ee8;
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-size: 23px;
+    font-weight: bold;
+}
+.brand h1{
+    color:#54a5ff;
+    letter-spacing:3px;
+}
+.brand p{
+    font-size:9px;
+    color:#91a8c5;
+}
+nav{
+    display:flex;
+    gap:20px;
+
+}
+nav a{
+    color:#aebed3;
+    text-decoration:none;
+    font-size:13px;
+}
+
+nav a:hover{
+    color:#54a5ff;
+}
+.header-right{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    color:#39d6a0;
+    font-size:11px;
+}
+.online-dot{
+    width:9px;
+    height:9px;
+    background:#39d6a0;
+    border-radius:50%;
+}
+#clock {
+    color: white;
+    margin-left: 10px;
+    font-family: monospace;
+    font-size: 12px;
+}
+
+/* CONTNET CSS */
+.page{
+    padding: 35px 5%
+}
+.page p{
+    color: #91a8c5;
+}
+.kpi-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    /* or you can write grid-template-columns: repeat(4, 1fr); */
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.kpi-card {
+    background-color: #14243a;
+    border: 1px solid #2a4262;
+    border-radius: 12px;
+    padding:22px;
+}
+
+.kpi-card:hover{
+    border:#438cf4;
+    transform: translate(-3px);
+}
